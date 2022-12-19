@@ -1,0 +1,3 @@
+Silver Corporate Cabs has a fleet of the most amazing and unique [**wedding cars in Melbourne**](https://www.silvercorporatecabs.com.au/weddings-cars-melbourne/). Whether you are looking for vintage wedding cars or budget wedding car for hire, you can rest assured that our services will provide you an exhilarating experience at cost effective prices. Contact us today!
+
+[![](https://www.silvercorporatecabs.com.au/wp-content/uploads/2022/11/Weddings-Cars.jpg)](https://www.silvercorporatecabs.com.au/weddings-cars-melbourne/)
